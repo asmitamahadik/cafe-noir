@@ -1,5 +1,7 @@
 # Cafe Noir
 
+**Live demo:** https://cafe-noir-delta.vercel.app
+
 A responsive restaurant menu and ordering app. The interface changes its look through the day, with separate morning, afternoon and evening palettes, and guests can browse the menu, build an order in a slide-out tray and go through checkout.
 
 ## Features
