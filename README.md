@@ -1,44 +1,58 @@
-# Noir Atelier Menu
+# Cafe Noir
 
-## Project Info
+A responsive restaurant menu and ordering app. The interface changes its look through the day, with separate morning, afternoon and evening palettes, and guests can browse the menu, build an order in a slide-out tray and go through checkout.
 
-A beautiful and responsive menu application for Noir Atelier.
+## Features
 
-## How to Run This Project
+- Time-aware theming that switches the UI between morning, afternoon and evening palettes
+- Multi-section menu with a detail modal for each item
+- Slide-out cart (the "tray") with live totals
+- Full checkout flow on its own order page
+- Scroll-triggered animations
+- Chef's Note sidebar
+- Responsive layout for desktop, tablet and mobile
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Tech stack
 
-Follow these steps:
+- React 18 and TypeScript, built with Vite
+- Tailwind CSS and shadcn/ui (Radix UI components)
+- Framer Motion for animations
+- React Router for page navigation
+- React Context for menu and cart state
+- React Hook Form and Zod for form validation
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+This is a frontend-only project. There is no backend, and the checkout flow is a UI demo, so no real payments are taken.
 
-# Step 2: Navigate to the project directory.
-cd noir-atelier-menu
+## Getting started
 
-# Step 3: Install the necessary dependencies.
-npm i
+Requires Node.js 18 or later.
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+git clone https://github.com/asmitamahadik/cafe-noir.git
+cd cafe-noir
+npm install
 npm run dev
 ```
 
-## Technologies Used
+The app opens at http://localhost:5173.
 
-This project is built with:
+| Command | What it does |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint |
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+## Project structure
+
+```
+src/
+├── pages/        Index (menu), Order (checkout), NotFound
+├── components/   Tray, UI components (shadcn/ui)
+├── context/      MenuContext, TrayContext
+└── App.tsx       Providers and routes
+```
 
 ## Deployment
 
-You can deploy this project using any standard static site hosting platform such as:
-
-- Vercel
-- Netlify
-- GitHub Pages
-- AWS S3 + CloudFront
+Cafe Noir builds to a static site, so it can be deployed to Vercel, Netlify or GitHub Pages with `npm run build`.
